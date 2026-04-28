@@ -1,0 +1,10 @@
+services:
+  adsflow:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: adsflow-web
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"

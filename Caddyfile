@@ -1,0 +1,6 @@
+neaksina.site, www.neaksina.site {
+  root * /usr/share/caddy
+  encode zstd gzip
+  try_files {path} /index.html
+  file_server
+}
